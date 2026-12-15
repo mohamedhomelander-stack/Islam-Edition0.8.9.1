@@ -1,0 +1,6 @@
+{
+  "appId": "com.rafiqalsalah.app",
+  "appName": "رفيق الصلاة",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

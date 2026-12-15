@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10251d"><link rel="manifest" href="manifest.webmanifest">
+<title>رفيق الصلاة | PRAYER</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="crescent">☾</span><div><b>رفيق الصلاة</b><small>PRAYER</small></div></div><button id="settingsOpen" class="round">⚙</button></header>
+<main>
+<section class="intro"><div id="dates" class="muted"></div><h1>السلام عليكم 🌙</h1><p>اجعل صلاتك وذكرك نور يومك.</p></section>
+<section class="hero"><small>الصلاة القادمة</small><div class="hero-line"><div><h2 id="nextPrayer">جارٍ حساب المواقيت</h2><span id="nextAt">اسمح بتحديد الموقع</span></div><strong id="timer">--:--:--</strong></div><div id="locationLabel" class="subtle">المواقيت حسب موقعك · طريقة الحساب المصرية</div></section>
+<section><div class="heading"><h3>مواقيت الصلاة</h3><button class="link" id="refresh">تحديث الموقع</button></div><div id="times" class="times"></div></section>
+<section class="card"><div class="heading"><h3>متابعة صلوات اليوم</h3><b id="dailyCount">0 / 5</b></div><div class="progress"><i id="dailyProgress"></i></div><div id="fardChecks" class="checks"></div><button class="link" data-open="tracker">تفاصيل السنن والمتابعة ←</button></section>
+<section class="tiles">
+<button data-open="qibla"><span>🧭</span>القبلة</button><button data-open="azkar"><span>📖</span>الأذكار</button><button data-open="tasbeeh"><span>📿</span>السبحة</button><button data-open="tracker"><span>🕌</span>المتابعة</button><button data-open="duas"><span>🤲</span>الأدعية</button><button data-open="quran"><span>📗</span>القرآن</button><button data-open="stats"><span>📊</span>الإحصائيات</button><button data-open="settings"><span>⚙️</span>الإعدادات</button>
+</section>
+<section id="panel" class="card hidden"></section>
+</main>
+<nav><button class="selected" data-home>⌂<small>الرئيسية</small></button><button data-open="qibla">🧭<small>القبلة</small></button><button data-open="azkar">📖<small>الأذكار</small></button><button data-open="tasbeeh">📿<small>السبحة</small></button></nav>
+<script src="app.js"></script>
+</body></html>
